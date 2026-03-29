@@ -1,0 +1,107 @@
+EXECUTED DEAL SUMMARY — CONFIDENTIAL
+Project Tidewater — Acquisition of Atlantic Advisory Partners, Inc.
+Closed: March 1, 2025
+
+PARTIES
+Acquirer: Independent Financial Partners, Inc. ("IFP")
+Target: Atlantic Advisory Partners, Inc. ("Atlantic")
+Legal Counsel (IFP): Carlton & Associates, Tampa FL
+Legal Counsel (Atlantic): Mitchell Graves, Jacksonville FL
+Financial Advisor to IFP: Raymond James Capital Markets (fairness opinion)
+
+TARGET PROFILE
+- Founded: 2012
+- Location: Jacksonville, FL
+- Financial Advisors: 35
+- Assets Under Management: $2.6B
+- Custodians: Fidelity Institutional (primary), Schwab (secondary)
+- Revenue (TTM): $14,800,000
+- EBITDA (TTM): $4,100,000
+- EBITDA Margin: 27.7%
+- Revenue Mix: 71% recurring (advisory), 22% transactional, 7% insurance/annuity trails
+- Client Demographics: 580 households, avg account size $4.5M
+- Advisor Retention: 89% over trailing 3 years (3 departures in 2023)
+
+VALUATION
+Enterprise Value: $41,000,000
+EV/Revenue: 2.8x
+EV/EBITDA: 10.0x
+Valuation Methodology: DCF (primary), comparable transactions (secondary)
+Premium: Above peer median due to Jacksonville strategic value and Fidelity custody alignment
+
+FINANCING
+Senior Secured Term Loan: $25,000,000
+  Lender: Regions Bank, Commercial & Industrial Lending
+  Rate: SOFR + 400 bps (all-in ~8.7% at close)
+  Maturity: 6 years
+  Amortization: 10% per annum, Years 1-3; 15% per annum, Years 4-6; balloon at maturity
+  Prepayment: 2% Year 1-2, 1% Year 3, 0% thereafter
+  Origination Fee: 0.65% ($162,500)
+
+Subordinated Debt: $6,000,000
+  Source: IFP Mezzanine Fund (internal capital)
+  Rate: 10% PIK (no cash pay for 24 months, then cash pay)
+  Maturity: 7 years
+
+Seller Rollover Equity: $4,000,000
+  Atlantic founder (Maria Vasquez) rolled 9.8% of consideration into IFP equity
+
+Equity: $6,000,000
+  Source: IFP balance sheet + cash reserves
+
+Total Leverage at Close: 7.6x EBITDA ($31M / $4.1M)
+Senior Leverage: 6.1x EBITDA
+Interest Coverage: 1.6x
+Debt Service Coverage: 1.15x (tight)
+
+COVENANT PACKAGE
+Financial Covenants (tested quarterly):
+- Maximum Total Leverage: 6.5x (stepping to 5.5x by Month 30)
+- Minimum Fixed Charge Coverage: 1.10x
+- Minimum EBITDA: $3,800,000
+- Minimum Liquidity: $2,000,000
+
+Negative Covenants:
+- No additional debt above $750,000 without consent
+- No distributions until leverage below 5.0x
+- Change of control requires 60-day notice and lender consent
+- Asset sale restriction: >$500K requires approval
+
+MANAGEMENT & TRANSITION
+- Maria Vasquez retained as Regional President, Southeast
+- Employment agreement: 3 years, $425,000 base + performance bonus
+- Non-compete: 24 months, state of Florida
+- 2 senior advisors promoted to branch manager roles
+- 32 of 35 advisors retained (3 departed within 90 days, managed attrition)
+- Client transition: 94.8% AUM retained at 6-month mark
+
+EARNOUT
+- $3,500,000 structured earnout over 2 years
+- Year 1: $1,750,000 if EBITDA ≥ $4,500,000
+- Year 2: $1,750,000 if EBITDA ≥ $5,000,000
+- Year 1 Result: MISSED — EBITDA was $4,320,000 (advisor departures impacted)
+- Year 2 Result: PENDING (tracking toward achievement)
+
+KEY DEAL METRICS (ACTUAL vs PROJECTED)
+                        Projected    Actual (12 months)
+Revenue                 $15,500,000  $14,200,000
+EBITDA                  $4,500,000   $4,320,000
+Advisor Count           35           32
+AUM                     $2.70B       $2.48B
+Client Retention        96%          94.8%
+Leverage (12-month)     6.0x         6.4x
+
+POST-CLOSE NOTES
+- Integration more complex than anticipated (dual custodian migration)
+- Fidelity → IFP Pershing migration took 7 months (planned 4 months)
+- 3 advisor departures attributed to compensation restructuring during transition
+- Jacksonville market producing recruiting leads despite initial turbulence
+- Revised 5-year IRR projection: 16.8% (down from 21.5% at close)
+
+LESSONS LEARNED
+- 10.0x EBITDA was aggressive; 8.5-9.0x would have provided more cushion
+- Dual custodian targets require longer integration timelines and higher transition budgets
+- DSCR at 1.15x left almost no margin; minimum 1.25x should be floor for future deals
+- PIK interest compounds faster than modeled when EBITDA underperforms
+- Advisor retention incentives should be structured over 18 months, not 12
+- Seller rollover at <10% does not sufficiently align incentives for transition support

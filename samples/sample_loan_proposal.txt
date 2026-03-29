@@ -1,0 +1,111 @@
+LOAN PROPOSAL — CONFIDENTIAL
+Prepared for: Independent Financial Partners, Inc.
+Prepared by: Atlantic National Bank, Commercial Lending Division
+Date: March 20, 2026
+Relationship Manager: Patricia Alvarez, SVP
+
+PURPOSE
+Acquisition financing for the purchase of Summit Advisory Group, a registered investment
+advisor with approximately 28 advisors and $1.8B in assets under management, currently
+custodied at Charles Schwab.
+
+BORROWER PROFILE
+Independent Financial Partners, Inc. ("IFP")
+- Established: 2001
+- Advisors: ~300
+- AUM: $12-15 billion
+- Custodians: Pershing LLC, Pershing PAS, Fidelity, Schwab
+- Historical Revenue Growth: 8-12% annually
+- Current Debt/EBITDA: 2.1x
+
+PROPOSED FACILITY TERMS
+
+Facility A — Senior Secured Term Loan
+  Amount: $22,000,000
+  Purpose: Acquisition of Summit Advisory Group
+  Interest Rate: SOFR + 325 bps (currently ~8.55%)
+  Rate Type: Floating, with option to fix via interest rate swap
+  Floor: SOFR floor of 3.00%
+  Maturity: 5 years
+  Amortization: 5-year straight-line (20% per annum)
+  Prepayment: No prepayment penalty after Year 1; 1% premium in Year 1
+  Origination Fee: 0.75% ($165,000)
+  
+Facility B — Revolving Credit Facility
+  Amount: $5,000,000
+  Purpose: Working capital and general corporate purposes
+  Interest Rate: SOFR + 275 bps
+  Commitment Fee: 0.25% on unused portion
+  Maturity: 3 years, renewable annually
+  Draw Period: Available immediately upon closing
+
+COLLATERAL
+  - First priority lien on all assets of IFP and Summit Advisory (post-acquisition)
+  - Pledge of 100% of equity interests in Summit Advisory Group
+  - Assignment of advisory agreements and revenue streams
+  - Personal guarantee of CEO limited to $2,000,000
+
+FINANCIAL COVENANTS (Tested Quarterly)
+  1. Maximum Total Leverage Ratio: 4.5x EBITDA (pro forma, including Summit)
+  2. Minimum Debt Service Coverage Ratio: 1.25x
+  3. Minimum Liquidity: $3,000,000 (cash + available revolver)
+  4. Maximum Capital Expenditures: $1,500,000 per fiscal year without consent
+
+REPORTING REQUIREMENTS
+  - Monthly unaudited financial statements within 30 days of month end
+  - Annual audited financial statements within 120 days of fiscal year end
+  - Quarterly compliance certificate
+  - Annual operating budget by December 15 of prior year
+  - Prompt notice of any advisor departures involving >$50M AUM
+
+NEGATIVE COVENANTS
+  - No additional indebtedness above $1,000,000 without prior written consent
+  - No distributions or dividends if leverage exceeds 3.5x or if in default
+  - No change in business model (must remain focused on independent financial advisory)
+  - No acquisitions above $5,000,000 without prior approval
+  - Maintenance of key man life insurance on CEO ($10M policy)
+
+AFFIRMATIVE COVENANTS
+  - Maintain all regulatory licenses (FINRA, SEC, state registrations)
+  - Maintain errors & omissions insurance with minimum $5M coverage
+  - Provide 30-day advance notice of any material regulatory examination or inquiry
+  - Retain independent auditor acceptable to lender
+
+CONDITIONS PRECEDENT TO CLOSING
+  - Satisfactory due diligence on Summit Advisory Group
+  - Appraisal of Summit Advisory practice value
+  - Legal opinion from borrower's counsel
+  - Environmental questionnaire (standard)
+  - Corporate authorization documents
+  - Executed purchase agreement for Summit Advisory
+
+INDICATIVE ECONOMICS
+  Summit Advisory Acquisition Price: $28,000,000
+  Projected Combined EBITDA (Year 1): $8,200,000
+  Pro Forma Leverage at Close: 2.7x ($22M / $8.2M)
+  Annual Debt Service: $5,120,000 ($4.4M principal + $720K estimated interest)
+  Projected DSCR: 1.60x
+  
+FEE SUMMARY
+  Origination Fee: $165,000 (0.75%)
+  Legal Fees (estimated): $85,000-$120,000
+  Appraisal Fee: $15,000
+  Total Estimated Closing Costs: $265,000-$300,000
+
+RATE COMPARISON (As of March 2026)
+  Market Range for Similar Facilities:
+  - SOFR + 300 to SOFR + 450 bps (senior secured, sponsor-backed)
+  - SOFR + 250 to SOFR + 350 bps (senior secured, strong balance sheet)
+  Our Proposed Rate: SOFR + 325 bps — competitive within market range
+  given IFP's existing leverage profile and track record.
+
+This proposal is subject to credit committee approval and satisfactory completion
+of due diligence. Terms are indicative and may be modified during the underwriting process.
+
+Valid for 30 days from date of issuance.
+
+Atlantic National Bank
+Commercial Lending Division
+Patricia Alvarez, Senior Vice President
+patricia.alvarez@atlanticnational.com
+(813) 555-0142

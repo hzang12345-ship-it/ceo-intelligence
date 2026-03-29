@@ -1,0 +1,129 @@
+EXECUTED DEAL SUMMARY — CONFIDENTIAL
+Project Summit — Acquisition of Pinnacle Financial Group, LLC
+Closed: November 1, 2025
+
+PARTIES
+Acquirer: Independent Financial Partners, Inc. ("IFP")
+Target: Pinnacle Financial Group, LLC ("Pinnacle")
+Legal Counsel (IFP): Carlton & Associates, Tampa FL
+Legal Counsel (Pinnacle): Baker Donelson, Nashville TN
+
+TARGET PROFILE
+- Founded: 2005
+- Location: Nashville, TN (2 offices: Nashville downtown + Brentwood)
+- Financial Advisors: 24
+- Assets Under Management: $2.1B
+- Custodian: Pershing PAS
+- Revenue (TTM): $12,400,000
+- EBITDA (TTM): $3,850,000
+- EBITDA Margin: 31.0%
+- Revenue Mix: 85% recurring (advisory/wrap fees), 12% transactional, 3% financial planning fees
+- Client Demographics: 425 households, avg account size $4.9M
+- Advisor Retention: 96% over trailing 3 years
+- Notable: 4 CFP® designees, 2 CFA® charterholders on staff
+
+VALUATION
+Enterprise Value: $32,700,000
+EV/Revenue: 2.6x
+EV/EBITDA: 8.5x
+Valuation Methodology: Comparable transactions (primary), DCF cross-check
+Rationale: Pershing PAS custody = seamless integration, high recurring revenue,
+           Nashville market growth, strong advisor credentials
+
+FINANCING
+Senior Secured Term Loan: $20,000,000
+  Lender: First Horizon Bank, Commercial Banking
+  Rate: SOFR + 325 bps (all-in ~8.05% at close)
+  Maturity: 5 years
+  Amortization: 20% per annum (straight-line quarterly payments)
+  Prepayment: No penalty
+  Origination Fee: 0.50% ($100,000)
+
+Seller Note: $5,000,000
+  Rate: 5.5% fixed
+  Maturity: 4 years
+  Quarterly interest payments; principal in 4 equal annual installments
+  Subordinated to senior facility
+
+Equity: $7,700,000
+  Source: IFP balance sheet ($5.2M) + seller rollover ($2.5M)
+
+Seller Rollover: $2,500,000 (7.6% of EV)
+  Pinnacle founders (James & Sarah Mitchell) rolled into IFP equity
+  Subject to 3-year lockup with tag-along rights
+
+Total Leverage at Close: 6.5x EBITDA ($25M / $3.85M)
+Senior Leverage: 5.2x EBITDA
+Interest Coverage: 2.1x
+Debt Service Coverage: 1.42x
+
+COVENANT PACKAGE
+Financial Covenants (incurrence-based, NOT quarterly testing):
+- Maximum Total Leverage for new debt: 5.5x
+- Minimum Liquidity: $2,500,000
+- Annual compliance certificate required
+
+Reporting Requirements:
+- Quarterly unaudited financials within 45 days
+- Annual audited within 90 days
+
+Negative Covenants:
+- No additional debt above $1,000,000 without notice
+- No distributions if leverage exceeds 5.0x
+- Key person insurance on James Mitchell ($5M)
+
+MANAGEMENT & TRANSITION
+- James Mitchell retained as Senior VP & Nashville Market Leader
+- Sarah Mitchell transitioned to advisory role (6-month consulting agreement)
+- Employment agreement: 4 years, $380,000 base + 15% EBITDA bonus above $4M threshold
+- Non-compete: 24 months, Nashville MSA
+- All 24 advisors retained; 0 departures through first 5 months
+- Client transition: 99.1% AUM retained at 5-month mark (deal closed Nov 2025)
+
+EARNOUT
+- $2,000,000 earnout over 2 years
+- Year 1: $1,000,000 if EBITDA ≥ $4,200,000
+- Year 2: $1,000,000 if EBITDA ≥ $4,600,000
+- Year 1 Result: PENDING (tracking favorably; Q1 2026 annualized EBITDA ~$4,350,000)
+
+KEY DEAL METRICS (ACTUAL vs PROJECTED — 5 months only)
+                        Projected    Actual (5 months annualized)
+Revenue                 $13,000,000  $13,200,000
+EBITDA                  $4,050,000   $4,150,000
+Advisor Count           24           24
+AUM                     $2.15B       $2.22B
+Client Retention        97%          99.1%
+Leverage (current)      5.8x         5.6x
+
+POST-CLOSE NOTES
+- Smoothest integration in IFP history
+- Pershing PAS custody required zero client re-papering
+- Technology migration completed in 6 weeks
+- Nashville market generating 3-4 inbound recruiting inquiries per month
+- James Mitchell proving effective as regional ambassador for IFP brand
+- Projected 5-year IRR: 24.8%
+
+LESSONS LEARNED
+- Pershing PAS alignment is the single largest integration accelerator
+- Incurrence-based covenants (vs. quarterly testing) provide operational flexibility
+- SOFR + 325 achievable with strong borrower profile and existing banking relationship
+- Seller note at 5.5% is attractive subordinated capital; keep using this structure
+- Nashville is an underserved market with strong demographics for wealth management
+- 20% annual amortization is aggressive but manageable with high-margin practice
+- Best deal structure to date; use as template for future acquisitions
+
+COMPARATIVE DEAL BENCHMARKS (IFP Acquisitions 2024-2025)
+
+| Metric              | Horizon (2024) | Atlantic (2025) | Pinnacle (2025) | IFP Target |
+|---------------------|----------------|-----------------|-----------------|------------|
+| EV/EBITDA           | 8.0x           | 10.0x           | 8.5x            | 8.0-9.0x   |
+| EV/Revenue          | 2.5x           | 2.8x            | 2.6x            | 2.5-3.0x   |
+| Total Leverage      | 6.5x           | 7.6x            | 6.5x            | ≤6.5x      |
+| Senior Leverage     | 5.4x           | 6.1x            | 5.2x            | ≤5.5x      |
+| Interest Coverage   | 1.9x           | 1.6x            | 2.1x            | ≥1.8x      |
+| DSCR                | 1.35x          | 1.15x           | 1.42x           | ≥1.25x     |
+| Senior Rate         | SOFR+350       | SOFR+400        | SOFR+325        | SOFR+300-375|
+| Client Retention    | 97.2%          | 94.8%           | 99.1%           | ≥95%       |
+| Advisor Retention   | 94.4%          | 91.4%           | 100%            | ≥95%       |
+| Integration (months)| 4              | 7               | 1.5             | ≤4         |
+| Projected 5yr IRR   | 22.4%          | 16.8%           | 24.8%           | ≥20%       |

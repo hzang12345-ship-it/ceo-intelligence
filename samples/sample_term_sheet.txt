@@ -1,0 +1,105 @@
+CONFIDENTIAL TERM SHEET
+Project Meridian — Acquisition of Compass Wealth Advisors, LLC
+Date: March 15, 2026
+Sponsor: Apex Capital Partners, LP
+
+1. TRANSACTION OVERVIEW
+   Acquirer: Independent Financial Partners, Inc. ("IFP")
+   Target: Compass Wealth Advisors, LLC ("Compass")
+   Transaction Type: 100% equity acquisition
+   Target Description: Independent RIA with 42 financial advisors, $3.2B AUM,
+                       custodied at Pershing and Fidelity. Headquartered in Tampa, FL.
+                       Primarily fee-based practice with 78% recurring revenue.
+
+2. VALUATION
+   Enterprise Value: $48,000,000
+   Trailing 12-Month Revenue: $18,500,000
+   Trailing 12-Month EBITDA: $5,200,000
+   EV/Revenue: 2.6x
+   EV/EBITDA: 9.2x
+   Basis: Comparable transactions in the independent BD/RIA space (8-12x EBITDA)
+
+3. FINANCING STRUCTURE
+   Senior Secured Term Loan: $30,000,000
+   Lender: First Republic Commercial Finance
+   Interest Rate: SOFR + 475 bps (current all-in ~9.8%)
+   Maturity: 7 years
+   Amortization: 1% per annum mandatory, bullet at maturity
+   Prepayment Premium: 3% in Year 1-2, 2% in Year 3-4, 1% in Year 5, 0% thereafter
+
+   Mezzanine Debt: $8,000,000
+   Lender: Apex Capital Partners Mezzanine Fund III
+   Interest Rate: 14% cash pay + 2% PIK toggle
+   Maturity: 8 years (subordinated to senior)
+   Warrants: 3% equity stake attached
+
+   Equity Contribution: $10,000,000
+   Source: IFP balance sheet + management rollover
+
+4. LEVERAGE
+   Total Debt / EBITDA: 7.3x ($38M / $5.2M)
+   Senior Debt / EBITDA: 5.8x ($30M / $5.2M)
+   Interest Coverage Ratio: 1.4x (EBITDA / Total Interest)
+   
+5. COVENANT PACKAGE
+   Financial Covenants (tested quarterly):
+   - Minimum Fixed Charge Coverage Ratio: 1.10x
+   - Maximum Total Leverage: 6.5x (stepping down to 5.5x by Year 3)
+   - Minimum EBITDA: $4,500,000 (trailing 12 months)
+   
+   Reporting Requirements:
+   - Monthly financial statements within 30 days
+   - Annual audited financials within 90 days
+   - Compliance certificate quarterly
+   
+   Negative Covenants:
+   - No additional indebtedness above $500,000 without consent
+   - No dividends or distributions until leverage below 4.0x
+   - No asset sales above $250,000 without consent
+   - Change of control triggers mandatory repayment
+
+6. MANAGEMENT ROLLOVER
+   Compass CEO (David Chen): 15% rollover equity ($1.5M of consideration rolled)
+   Vesting: 4-year schedule with 1-year cliff
+   Earnout: Additional $4,000,000 payable if EBITDA exceeds $6,500,000 in Year 2
+   Employment Agreement: 3-year term, non-compete 24 months post-departure
+   
+7. EQUITY STRUCTURE (POST-CLOSE)
+   IFP: 78% ownership
+   Compass Management (rollover): 15%
+   Apex Capital (mezz warrants): 3%
+   Option Pool (future hires): 4%
+
+8. EXIT PROVISIONS
+   Tag-Along Rights: All minority holders at 75% threshold
+   Drag-Along Rights: Triggered at 60% vote (below standard 67-75%)
+   Right of First Refusal: 15-day exercise window (below standard 30 days)
+   Put/Call Options: Management put exercisable Year 4-6 at trailing 8x EBITDA
+   
+9. REPRESENTATIONS & WARRANTIES
+   Materiality Scrape: Applied to all fundamental representations
+   Knowledge Qualifier: Limited to actual knowledge of officers (no duty of inquiry)
+   Survival Period: 18 months for general reps, 36 months for fundamental reps
+   Indemnification Cap: 15% of Enterprise Value ($7.2M)
+   Basket/Deductible: $240,000 (0.5% of EV), tipping basket
+
+10. CONDITIONS PRECEDENT
+    - Satisfactory completion of financial and legal due diligence
+    - HSR Act clearance (if applicable)
+    - Third-party consents from Pershing and Fidelity custodial agreements
+    - Key person life insurance on David Chen ($5M policy)
+    - Tail D&O insurance for 6 years post-closing
+    
+11. TIMELINE
+    LOI Execution: March 15, 2026
+    Due Diligence Period: 60 days (through May 14, 2026)
+    Definitive Agreement: June 1, 2026
+    Target Close: July 1, 2026
+    
+12. EXCLUSIVITY
+    IFP granted 90-day exclusivity period from LOI execution.
+    Break-up fee of $1,440,000 (3% of EV) payable by Compass if terminated
+    for acceptance of superior proposal.
+
+CONFIDENTIAL — FOR DISCUSSION PURPOSES ONLY
+This term sheet is non-binding except for exclusivity, confidentiality, and governing law provisions.

@@ -1,0 +1,93 @@
+EXECUTED DEAL SUMMARY — CONFIDENTIAL
+Project Lighthouse — Acquisition of Horizon Wealth Management, LLC
+Closed: September 15, 2024
+
+PARTIES
+Acquirer: Independent Financial Partners, Inc. ("IFP")
+Target: Horizon Wealth Management, LLC ("Horizon")
+Legal Counsel (IFP): Carlton & Associates, Tampa FL
+Legal Counsel (Horizon): Whitfield Park LLP, Charlotte NC
+
+TARGET PROFILE
+- Founded: 2008
+- Location: Charlotte, NC
+- Financial Advisors: 18
+- Assets Under Management: $1.4B
+- Custodian: Pershing LLC
+- Revenue (TTM): $8,200,000
+- EBITDA (TTM): $2,600,000
+- EBITDA Margin: 31.7%
+- Revenue Mix: 82% recurring (advisory fees), 18% transactional
+- Client Demographics: 340 households, avg account size $4.1M
+- Advisor Retention: 94% over trailing 3 years
+
+VALUATION
+Enterprise Value: $20,800,000
+EV/Revenue: 2.5x
+EV/EBITDA: 8.0x
+Valuation Methodology: Comparable transactions (6 recent independent RIA deals)
+Premium/Discount: Slight discount to peer median (8.5x) due to Charlotte market concentration
+
+FINANCING
+Senior Secured Term Loan: $14,000,000
+  Lender: Pinnacle Bank Commercial
+  Rate: SOFR + 350 bps (all-in ~8.2% at close)
+  Maturity: 5 years
+  Amortization: 15% per annum (straight-line)
+  Prepayment: No penalty after 12 months; 1% in Year 1
+  Origination Fee: 0.50% ($70,000)
+
+Seller Note: $3,000,000
+  Rate: 6.0% fixed
+  Maturity: 3 years, interest-only with balloon
+  Subordinated to senior facility
+
+Equity: $3,800,000
+  Source: IFP balance sheet
+
+Total Leverage at Close: 6.5x EBITDA ($17M / $2.6M)
+Senior Leverage: 5.4x EBITDA
+Interest Coverage: 1.9x
+Debt Service Coverage: 1.35x
+
+COVENANT PACKAGE
+- Maximum Total Leverage: 5.5x (step-down from 6.5x at close over 24 months)
+- Minimum DSCR: 1.20x
+- Minimum Liquidity: $1,500,000
+- Financial covenants tested quarterly
+- Reporting: Monthly unaudited, annual audited within 90 days
+
+MANAGEMENT & TRANSITION
+- Horizon founder (Robert Tanner) retained as Managing Director, 2-year employment agreement
+- Management rollover: 10% ($2.08M equity value retained)
+- Non-compete: 18 months, 50-mile radius
+- All 18 advisors retained with 12-month guaranteed compensation packages
+- Client transition: 98.5% AUM retained at 6-month mark
+
+EARNOUT
+- $2,500,000 additional consideration
+- Payable if combined EBITDA exceeds $3,200,000 in Year 1
+- Result: ACHIEVED — Year 1 combined EBITDA was $3,450,000
+- Earnout paid in full, September 2025
+
+KEY DEAL METRICS (ACTUAL vs PROJECTED)
+                        Projected    Actual (12 months)
+Revenue                 $8,400,000   $8,750,000
+EBITDA                  $2,700,000   $2,920,000
+Advisor Count           18           17 (1 retirement)
+AUM                     $1.45B       $1.52B
+Client Retention        95%          97.2%
+Leverage (12-month)     5.2x         4.9x
+
+POST-CLOSE NOTES
+- Integration completed in 4 months (ahead of 6-month plan)
+- Pershing custody simplified integration (same custodian as IFP)
+- Technology migration to IFP platform completed October 2024
+- Net advisor recruiting: +3 advisors joined IFP Charlotte office by Q1 2025
+- Total deal IRR (projected 5-year): 22.4%
+
+LESSONS LEARNED
+- Charlotte market provided strong recruiting pipeline post-acquisition
+- Seller note structure reduced upfront cash outlay effectively
+- Conservative leverage (vs. peers at 7-8x) provided covenant cushion
+- Early earnout achievement boosted seller relationship for referrals
